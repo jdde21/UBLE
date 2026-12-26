@@ -16,17 +16,17 @@ Finding a dormitory at UPLB is slow, scattered, and hard to track. Students subm
 
 ### Student Features
 <p align="center">
-  <img src="screenshots/studentFeatures.jpg" alt="UBLE Student Features" width="750" />
+  <img src="screenshots/studentFeatures.png" alt="UBLE Student Features" width="750" />
 </p>
 
 ### Manager Features
 <p align="center">
-  <img src="screenshots/managerFeatures.jpg" alt="UBLE Manager Features" width="750" />
+  <img src="screenshots/managerFeatures.png" alt="UBLE Manager Features" width="750" />
 </p>
 
 ### Landlord Features
 <p align="center">
-  <img src="screenshots/landlordFeatures.jpg" alt="UBLE Landlord Features" width="750" />
+  <img src="screenshots/landlordFeatures.png" alt="UBLE Landlord Features" width="750" />
 </p>
 
 ---
