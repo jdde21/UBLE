@@ -12,6 +12,25 @@ Finding a dormitory at UPLB is slow, scattered, and hard to track. Students subm
 
 ---
 
+## 📸 Screenshots
+
+### Student Features
+<p align="center">
+  <img src="screenshots/studentFeatures.jpg" alt="UBLE Student Features" width="750" />
+</p>
+
+### Manager Features
+<p align="center">
+  <img src="screenshots/managerFeatures.jpg" alt="UBLE Manager Features" width="750" />
+</p>
+
+### Landlord Features
+<p align="center">
+  <img src="screenshots/landlordFeatures.jpg" alt="UBLE Landlord Features" width="750" />
+</p>
+
+---
+
 ## 📊 Why UBLE?
 
 - **3 out of 5** students can’t find the right dormitory *(Ines, 2022)*
